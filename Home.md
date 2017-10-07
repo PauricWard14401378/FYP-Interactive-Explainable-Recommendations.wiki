@@ -8,4 +8,4 @@ Project Allocated - 21/09/2017
 
 [Project Specification](https://csprojects.ucd.ie/content/interactive-explainable-recommendations)
 
-Week 1 - Starting 25/09/2017
+[Week 1 - Starting 25/09/2017](https://github.com/PauricWard14401378/FYP-Interactive-Explainable-Recommendations/wiki/Week-1)
